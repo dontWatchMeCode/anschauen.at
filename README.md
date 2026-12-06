@@ -1,8 +1,6 @@
 # anschauen.at
 
-Static website that showcases books.
-
-Can be viewed [here](https://dontwatchmecode.github.io/anschauen.at/).
+Static site for *Leben Erleben*, a German poetry collection.
 
 ## Credits
 
