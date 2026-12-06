@@ -1,17 +1,9 @@
-# "anschauen.at"
+# anschauen.at
 
-Simple Website to showcase books.
+Static website that showcases books.
 
-Can be viewed on [here](https://m-gschwandtner.github.io/anschauen.at/).
+Can be viewed [here](https://dontwatchmecode.github.io/anschauen.at/).
 
-## Libraries / Frameworks
+## Credits
 
 [Material Design for Bootstrap](https://mdbootstrap.com)
-
-## To-Do
-
-- [ ] preview link on mobile not intuitive
-- [x] seo: sitemap & meta description
-- [ ] images in proper format & compress
-- [ ] accessibility: alt, ...
-- [x] secund layout for books (img right)
